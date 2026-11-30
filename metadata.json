@@ -1,0 +1,6 @@
+{
+  "name": "Verra — Curated Skincare Discovery",
+  "description": "Thoughtfully curated skincare. Nothing important left unexplained. Discover verified real skincare products with clear ingredient explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
