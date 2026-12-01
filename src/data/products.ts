@@ -240,7 +240,7 @@ const CORE_PRODUCTS: Product[] = [
         'Persistent inflammatory or cystic acne warrants evaluation by a qualified dermatologist.',
       ],
       uncertaintyNote:
-        'Because leave-on contact time varies from person to person (15 seconds vs. 60 seconds), exfoliation strength depends noticeably on how you wash.',
+        'Because rinse-off contact time varies from person to person (15 seconds vs. 60 seconds), exfoliation strength can depend on how you use the cleanser.',
     },
     curationRationale: [
       'Full INCI list and key active concentration openly disclosed by the brand.',

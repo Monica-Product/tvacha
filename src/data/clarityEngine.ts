@@ -1715,6 +1715,6 @@ export function evaluateSkinFit(
     evidenceLimitations: evidenceLimitations.slice(0, 4),
     balancedSummary,
     ruleTransparencyNote:
-      'Assessed using deterministic rules over verified product disclosures (suitableSkinTypes, skinProfileGuide, keyIngredients, and cautions)—primary skin type and each selected skin concern are evaluated transparently, never medical advice or guaranteed compatibility.',
+      'This assessment uses transparent rules based on product information, including stated skin suitability, ingredient details and usage cautions. It is informational guidance, not medical advice or a guarantee of compatibility.',
   };
 }

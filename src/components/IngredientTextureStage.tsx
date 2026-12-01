@@ -17,7 +17,7 @@ const EDITORIAL_STAGE_SPECS: Record<IngredientStageKey, EditorialStageSpec> = {
     eyebrow: 'VITAMIN B3 • BARRIER & TONE',
     metric: '2% – 5%',
     metricIsNumeric: true,
-    subLabel: 'Optimal clinical range',
+    subLabel: 'Commonly studied concentration range',
     targetLayer: 'Outer Epidermis',
     solubility: 'Water-soluble',
     ambientBase:

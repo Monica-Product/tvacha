@@ -34,7 +34,7 @@ const SLIDE_CHAPTERS = [
   { index: 1, number: '02', shortLabel: "What's Inside?", title: "What's Inside?" },
   { index: 2, number: '03', shortLabel: 'Skin Fit', title: 'Skin Fit' },
   { index: 3, number: '04', shortLabel: 'How to Use', title: 'How to Use' },
-  { index: 4, number: '05', shortLabel: 'The Details', title: 'The Details' },
+  { index: 4, number: '05', shortLabel: 'Product Clarity Report', title: 'Product Clarity Report' },
 ] as const;
 
 export function ProductDetailPage({
